@@ -1,0 +1,24 @@
+# Build output
+analyser
+analyser.exe
+build/
+cmake-build-*/
+
+# CLion
+.idea/
+
+# VS Code
+.vscode/
+
+# Object files and binaries
+*.o
+*.obj
+*.exe
+
+# Generated reports (regenerated on every run)
+results.txt
+tests/*_results.txt
+
+# OS
+.DS_Store
+Thumbs.db
